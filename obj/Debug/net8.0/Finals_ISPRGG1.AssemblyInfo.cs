@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Finals_ISPRGG1")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cd84a9b70bdcc5ee509417c587a40aa938a5e152")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9af6959c3db25d1e9941d4bcd177c3203cd7717f")]
 [assembly: System.Reflection.AssemblyProductAttribute("Finals_ISPRGG1")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Finals_ISPRGG1")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

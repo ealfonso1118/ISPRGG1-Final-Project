@@ -73,7 +73,7 @@ namespace Finals_ISPRGG1
                         break;
 
                     case 'D':
-
+                        DeleteStudent.Run(studentList, studentID);
                         break;
 
                     case 'Q':
