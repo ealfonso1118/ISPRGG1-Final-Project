@@ -20,7 +20,7 @@ namespace Finals_ISPRGG1
             {
 
                 Console.Write("Last name: ");
-                lastName = Console.ReadLine();
+                lastName = Console.ReadLine() ?? string.Empty;
 
                 if (!string.IsNullOrWhiteSpace(lastName) && lastName.Length <= 20)
                 {
@@ -36,7 +36,7 @@ namespace Finals_ISPRGG1
             {
 
                 Console.Write("First name: ");
-                firstName = Console.ReadLine();
+                firstName = Console.ReadLine() ?? string.Empty;
 
                 if (!string.IsNullOrWhiteSpace(firstName) && firstName.Length <= 20)
                 {
@@ -52,7 +52,7 @@ namespace Finals_ISPRGG1
             {
 
                 Console.Write("Middle name: ");
-                middleName = Console.ReadLine();
+                middleName = Console.ReadLine() ?? string.Empty;
 
                 if (!string.IsNullOrWhiteSpace(middleName) && middleName.Length <= 20)
                 {
@@ -71,7 +71,7 @@ namespace Finals_ISPRGG1
             {
 
                 Console.Write("ID number: ");
-                id = Console.ReadLine();
+                id = Console.ReadLine() ?? string.Empty;
 
                 validID = true;
 
@@ -96,6 +96,13 @@ namespace Finals_ISPRGG1
 
                 if (validID)
                 {
+
+                    if (studentID.ContainsKey(id))
+                    {
+
+                        Console.WriteLine("ID already exists. Try again.");
+                        continue;
+                    }
 
                     break;
                 }

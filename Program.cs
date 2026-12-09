@@ -28,7 +28,7 @@ namespace Finals_ISPRGG1
                 Console.WriteLine("---------------------------------------------------------------------------------");
 
                 Console.Write("Command: ");
-                string input = Console.ReadLine();
+                string input = Console.ReadLine() ?? string.Empty;
 
                 if (string.IsNullOrWhiteSpace(input))
                 {
@@ -52,6 +52,7 @@ namespace Finals_ISPRGG1
 
                     case 'E':
 
+                        EditStudent.Run(studentList, studentID);
                         break;
 
                     case 'V':
@@ -65,11 +66,11 @@ namespace Finals_ISPRGG1
                         break;
 
                     case 'L':
-                        //StreamReader
+                        LoadStudents.Run(studentList, studentID);
                         break;
 
                     case 'S':
-                        //StreamWriter
+                        SaveStudents.Run(studentList);
                         break;
 
                     case 'D':
@@ -78,7 +79,7 @@ namespace Finals_ISPRGG1
 
                     case 'Q':
 
-                        Console.WriteLine("Quit Proram!");
+                        Console.WriteLine("Quit Program!");
                         break;
 
                     default:

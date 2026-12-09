@@ -9,7 +9,7 @@ public class FindStudent
         Console.WriteLine("Find a Student.\n");
 
         Console.Write("Enter the ID number of the student you want to find: ");
-        string id = Console.ReadLine();
+        string id = Console.ReadLine() ?? string.Empty;
 
         if (studentID.ContainsKey(id))
         {
@@ -20,5 +20,9 @@ public class FindStudent
         {
             Console.WriteLine("Student not found.");
         }
+
+        Console.Write("Press any key to continue...");
+        Console.ReadKey();
+        Console.Clear();
     }
 }
