@@ -63,6 +63,21 @@ namespace Finals_ISPRGG1
                 Console.WriteLine("Maximum of 20 characters only. Try again.");
             }
 
+            string course;
+            while (true)
+            {
+
+                Console.Write("Course: ");
+                course = Console.ReadLine() ?? string.Empty;
+
+                if (!string.IsNullOrWhiteSpace(course) && course.Length <= 20)
+                {
+
+                    break;
+                }
+
+                Console.WriteLine("Maximum of 20 characters only. Try again.");
+            }
 
             string id;
             bool validID;
@@ -110,7 +125,7 @@ namespace Finals_ISPRGG1
                 Console.WriteLine("ID must contain exactly 8 digits. Numbers only. Try again.");
             }
 
-            string fullInfo = $"{lastName}, {firstName} {middleName}";
+            string fullInfo = $"{lastName}, {firstName} {middleName} - {course}";
             studentID.Add(id, fullInfo);
 
             Dictionary<string, string> student = new Dictionary<string, string>();
@@ -119,6 +134,7 @@ namespace Finals_ISPRGG1
             student["firstName"] = firstName;
             student["middleName"] = middleName;
             student["ID"] = id;
+            student["Course"] = course;
 
             students.Add(student);
 

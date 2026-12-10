@@ -41,6 +41,7 @@ namespace Finals_ISPRGG1
                                 student["lastName"] + "," +
                                 student["firstName"] + "," +
                                 student["middleName"] + "," +
+                                student["Course"] + ", " +
                                 student["ID"]
                             );
                         }

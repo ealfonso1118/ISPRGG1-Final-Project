@@ -51,7 +51,7 @@ namespace Finals_ISPRGG1
 
                             string[] studentData = line.Split(',');
 
-                            if (studentData.Length != 4)
+                            if (studentData.Length != 5)
                             {
 
                                 malformedCount++;
@@ -61,7 +61,8 @@ namespace Finals_ISPRGG1
                             string lastName = studentData[0].Trim();
                             string firstName = studentData[1].Trim();
                             string middleName = studentData[2].Trim();
-                            string id = studentData[3].Trim();
+                            string course = studentData[3].Trim();
+                            string id = studentData[4].Trim();
 
                             if (studentID.ContainsKey(id))
                             {
@@ -75,10 +76,11 @@ namespace Finals_ISPRGG1
                             student["lastName"] = lastName;
                             student["firstName"] = firstName;
                             student["middleName"] = middleName;
+                            student["Course"] = course;
                             student["ID"] = id;
 
                             studentList.Add(student);
-                            studentID[id] = $"{lastName}, {firstName} {middleName}";
+                            studentID[id] = $"{lastName}, {firstName} {middleName} - {course}";
                             loadedCount++;
                         }
                     }

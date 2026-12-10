@@ -29,8 +29,8 @@ namespace Finals_ISPRGG1
                     Console.WriteLine("Last Name: " + studentList[i]["lastName"]);
                     Console.WriteLine("First Name: " + studentList[i]["firstName"]);
                     Console.WriteLine("Middle Name: " + studentList[i]["middleName"]);
+                    Console.WriteLine("Course: " + studentList[i]["Course"]);
                     Console.WriteLine("ID: " + studentList[i]["ID"]);
-
                     Console.WriteLine("\nEnter New Information.");
 
                     string lastName;
@@ -81,12 +81,30 @@ namespace Finals_ISPRGG1
                         Console.WriteLine("Maximum of 20 characters only. Try again.");
                     }
 
+                    string course;
+                    while (true)
+                    {
+
+                        Console.Write("Course: ");
+                        course = (Console.ReadLine() ?? string.Empty).Trim();
+
+                        if (!string.IsNullOrWhiteSpace(course) && course.Length <= 20)
+                        {
+
+                            break;
+                        }
+
+                        Console.WriteLine("Maximum of 20 characters only. Try again.");
+                    }
+
+
                     studentList[i]["lastName"] = lastName;
                     studentList[i]["firstName"] = firstName;
                     studentList[i]["middleName"] = middleName;
+                    studentList[i]["Course"] = course;
 
                     string id = studentList[i]["ID"];
-                    studentID[id] = $"{lastName}, {firstName} {middleName}";
+                    studentID[id] = $"{lastName}, {firstName} {middleName} - {course}";
 
                     Console.WriteLine("\nStudent information successfully updated!");
 
